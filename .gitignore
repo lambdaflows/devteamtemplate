@@ -1,0 +1,9 @@
+node_modules/
+.claude/agent-memory/
+.claude/worktrees/
+.claude/tasks/
+.claude/teams/
+.playwright-mcp/
+*.png
+*.jpg
+.DS_Store
